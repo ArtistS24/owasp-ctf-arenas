@@ -1,5 +1,5 @@
-%PDF-1.3
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.4
+%“Œ‹ž
 1 0 obj
 <<
 /F1 2 0 R /F2 3 0 R /F3 5 0 R /F4 7 0 R /F5 11 0 R
@@ -190,10 +190,11 @@ endobj
 >>
 endobj
 23 0 obj
-<<
-/Author (anonymous) /CreationDate (D:20260531154718+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20260531154718+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (untitled) /Trapped /False
->>
+<< /Title (CorpLink PHP Lab - 04 Insecure Cookie Handling)
+   /Author (Denis Albin)
+   /Subject (Web Application Security Walkthrough)
+   /Creator (Denis Albin)
+   /Producer (Denis Albin) >>
 endobj
 24 0 obj
 <<
@@ -266,149 +267,41 @@ endobj
 xref
 0 34
 0000000000 65535 f 
-0000000061 00000 n 
-0000000133 00000 n 
-0000000240 00000 n 
-0000000352 00000 n 
-0000000547 00000 n 
-0000000652 00000 n 
-0000095935 00000 n 
-0000096050 00000 n 
-0000096308 00000 n 
-0000189680 00000 n 
-0000189939 00000 n 
-0000190017 00000 n 
-0000335473 00000 n 
-0000335733 00000 n 
-0000459969 00000 n 
-0000460229 00000 n 
-0000460489 00000 n 
-0000615744 00000 n 
-0000616004 00000 n 
-0000616264 00000 n 
-0000734687 00000 n 
-0000734947 00000 n 
-0000735017 00000 n 
-0000735279 00000 n 
-0000735394 00000 n 
-0000735927 00000 n 
-0000738563 00000 n 
-0000740682 00000 n 
-0000742751 00000 n 
-0000744743 00000 n 
-0000747117 00000 n 
-0000749573 00000 n 
-0000751559 00000 n 
+0000000015 00000 n 
+0000000087 00000 n 
+0000000194 00000 n 
+0000000306 00000 n 
+0000000501 00000 n 
+0000000606 00000 n 
+0000095889 00000 n 
+0000096004 00000 n 
+0000096262 00000 n 
+0000189634 00000 n 
+0000189893 00000 n 
+0000189971 00000 n 
+0000335427 00000 n 
+0000335687 00000 n 
+0000459923 00000 n 
+0000460183 00000 n 
+0000460443 00000 n 
+0000615698 00000 n 
+0000615958 00000 n 
+0000616218 00000 n 
+0000734641 00000 n 
+0000734901 00000 n 
+0000734971 00000 n 
+0000735178 00000 n 
+0000735293 00000 n 
+0000735826 00000 n 
+0000738462 00000 n 
+0000740581 00000 n 
+0000742650 00000 n 
+0000744642 00000 n 
+0000747016 00000 n 
+0000749472 00000 n 
+0000751458 00000 n 
 trailer
-<<
-/ID 
-[<6ecdb28133bee1243587d34024045d5e><6ecdb28133bee1243587d34024045d5e>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 23 0 R
-/Root 22 0 R
-/Size 34
->>
+<< /Size 34 /Root 22 0 R /Info 23 0 R /ID [<50d4433a2e6b1bec70b7d3fc394e9ee3><50d4433a2e6b1bec70b7d3fc394e9ee3>] >>
 startxref
-754085
-%%EOF
-%BeginExifToolUpdate
-22 0 obj
-<<
-/PageMode /UseNone
-/Pages 24 0 R
-/Type /Catalog
-/Metadata 34 0 R
->>
-endobj
-23 0 obj
-<<
-/Author (Denis Albin)
-/Creator (Denis Albin)
-/Subject (Web Application Security Walkthrough)
-/Title (CorpLink PHP Lab - 04 Insecure Cookie Handling)
->>
-endobj
-34 0 obj
-<<
-/Type /Metadata
-/Subtype /XML
-/Length 3240
->>
-stream
-<?xpacket begin='ï»¿' id='W5M0MpCehiHzreSzNTczkc9d'?>
-<x:xmpmeta xmlns:x='adobe:ns:meta/' x:xmptk='Image::ExifTool 13.50'>
-<rdf:RDF xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#'>
-
- <rdf:Description rdf:about=''
-  xmlns:dc='http://purl.org/dc/elements/1.1/'>
-  <dc:creator>
-   <rdf:Seq>
-    <rdf:li>Denis Albin</rdf:li>
-   </rdf:Seq>
-  </dc:creator>
-  <dc:subject>
-   <rdf:Bag>
-    <rdf:li>Web Application Security Walkthrough</rdf:li>
-   </rdf:Bag>
-  </dc:subject>
-  <dc:title>
-   <rdf:Alt>
-    <rdf:li xml:lang='x-default'>CorpLink PHP Lab - 04 Insecure Cookie Handling</rdf:li>
-   </rdf:Alt>
-  </dc:title>
- </rdf:Description>
-
- <rdf:Description rdf:about=''
-  xmlns:pdf='http://ns.adobe.com/pdf/1.3/'>
-  <pdf:Author>Denis Albin</pdf:Author>
- </rdf:Description>
-</rdf:RDF>
-</x:xmpmeta>
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-<?xpacket end='w'?>
-endstream
-endobj
-xref
-0 1
-0000000000 65535 f 
-22 2
-0000755003 00000 n 
-0000755090 00000 n 
-34 1
-0000755261 00000 n 
-trailer
-<<
-/ID [ <6ecdb28133bee1243587d34024045d5e> <70cdb28133bee1243587d34024045d5e> ]
-/Info 23 0 R
-/Root 22 0 R
-/Size 35
-/Prev 754085
->>
-%EndExifToolUpdate 754982
-startxref
-758585
+753984
 %%EOF

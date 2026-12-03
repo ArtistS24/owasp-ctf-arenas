@@ -1,5 +1,5 @@
-%PDF-1.3
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.4
+%“Œ‹ž
 1 0 obj
 <<
 /F1 2 0 R /F2 3 0 R /F3 5 0 R /F4 7 0 R
@@ -225,10 +225,11 @@ endobj
 >>
 endobj
 26 0 obj
-<<
-/Author (anonymous) /CreationDate (D:20260531163123+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20260531163123+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (untitled) /Trapped /False
->>
+<< /Title (CorpNet SQLi Lab - Auth Bypass & UNION SQL Injection)
+   /Author (Denis Albin)
+   /Subject (Web Application Security Walkthrough)
+   /Creator (Denis Albin)
+   /Producer (Denis Albin) >>
 endobj
 27 0 obj
 <<
@@ -316,154 +317,46 @@ endobj
 xref
 0 39
 0000000000 65535 f 
-0000000061 00000 n 
-0000000122 00000 n 
-0000000229 00000 n 
-0000000341 00000 n 
-0000000536 00000 n 
-0000000641 00000 n 
-0000085932 00000 n 
-0000086047 00000 n 
-0000086305 00000 n 
-0000298982 00000 n 
-0000299241 00000 n 
-0000330723 00000 n 
-0000330983 00000 n 
-0000393900 00000 n 
-0000394160 00000 n 
-0000394420 00000 n 
-0000440078 00000 n 
-0000440338 00000 n 
-0000533349 00000 n 
-0000533609 00000 n 
-0000533869 00000 n 
-0000569077 00000 n 
-0000569337 00000 n 
-0000604687 00000 n 
-0000604947 00000 n 
-0000605017 00000 n 
-0000605279 00000 n 
-0000605412 00000 n 
-0000605957 00000 n 
-0000608578 00000 n 
-0000610782 00000 n 
-0000613050 00000 n 
-0000615547 00000 n 
-0000618316 00000 n 
-0000620793 00000 n 
-0000623661 00000 n 
-0000625594 00000 n 
-0000628503 00000 n 
+0000000015 00000 n 
+0000000076 00000 n 
+0000000183 00000 n 
+0000000295 00000 n 
+0000000490 00000 n 
+0000000595 00000 n 
+0000085886 00000 n 
+0000086001 00000 n 
+0000086259 00000 n 
+0000298936 00000 n 
+0000299195 00000 n 
+0000330677 00000 n 
+0000330937 00000 n 
+0000393854 00000 n 
+0000394114 00000 n 
+0000394374 00000 n 
+0000440032 00000 n 
+0000440292 00000 n 
+0000533303 00000 n 
+0000533563 00000 n 
+0000533823 00000 n 
+0000569031 00000 n 
+0000569291 00000 n 
+0000604641 00000 n 
+0000604901 00000 n 
+0000604971 00000 n 
+0000605184 00000 n 
+0000605317 00000 n 
+0000605862 00000 n 
+0000608483 00000 n 
+0000610687 00000 n 
+0000612955 00000 n 
+0000615452 00000 n 
+0000618221 00000 n 
+0000620698 00000 n 
+0000623566 00000 n 
+0000625499 00000 n 
+0000628408 00000 n 
 trailer
-<<
-/ID 
-[<f71d41a83da3cb66924b5a34fc2cc930><f71d41a83da3cb66924b5a34fc2cc930>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 26 0 R
-/Root 25 0 R
-/Size 39
->>
+<< /Size 39 /Root 25 0 R /Info 26 0 R /ID [<7a4cd8ff8f8934d1f80cc1f923003939><7a4cd8ff8f8934d1f80cc1f923003939>] >>
 startxref
-630970
-%%EOF
-%BeginExifToolUpdate
-25 0 obj
-<<
-/PageMode /UseNone
-/Pages 27 0 R
-/Type /Catalog
-/Metadata 39 0 R
->>
-endobj
-26 0 obj
-<<
-/Author (Denis Albin)
-/Creator (Denis Albin)
-/Subject (Web Application Security Walkthrough)
-/Title (CorpNet SQLi Lab - UNION & Blind SQL Injection)
->>
-endobj
-39 0 obj
-<<
-/Type /Metadata
-/Subtype /XML
-/Length 3244
->>
-stream
-<?xpacket begin='ï»¿' id='W5M0MpCehiHzreSzNTczkc9d'?>
-<x:xmpmeta xmlns:x='adobe:ns:meta/' x:xmptk='Image::ExifTool 13.50'>
-<rdf:RDF xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#'>
-
- <rdf:Description rdf:about=''
-  xmlns:dc='http://purl.org/dc/elements/1.1/'>
-  <dc:creator>
-   <rdf:Seq>
-    <rdf:li>Denis Albin</rdf:li>
-   </rdf:Seq>
-  </dc:creator>
-  <dc:subject>
-   <rdf:Bag>
-    <rdf:li>Web Application Security Walkthrough</rdf:li>
-   </rdf:Bag>
-  </dc:subject>
-  <dc:title>
-   <rdf:Alt>
-    <rdf:li xml:lang='x-default'>CorpNet SQLi Lab - UNION &amp; Blind SQL Injection</rdf:li>
-   </rdf:Alt>
-  </dc:title>
- </rdf:Description>
-
- <rdf:Description rdf:about=''
-  xmlns:pdf='http://ns.adobe.com/pdf/1.3/'>
-  <pdf:Author>Denis Albin</pdf:Author>
- </rdf:Description>
-</rdf:RDF>
-</x:xmpmeta>
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-<?xpacket end='w'?>
-endstream
-endobj
-xref
-0 1
-0000000000 65535 f 
-25 2
-0000631988 00000 n 
-0000632075 00000 n 
-39 1
-0000632246 00000 n 
-trailer
-<<
-/ID [ <f71d41a83da3cb66924b5a34fc2cc930> <f91d41a83da3cb66924b5a34fc2cc930> ]
-/Info 26 0 R
-/Root 25 0 R
-/Size 40
-/Prev 630970
->>
-%EndExifToolUpdate 631967
-startxref
-635574
+630875
 %%EOF

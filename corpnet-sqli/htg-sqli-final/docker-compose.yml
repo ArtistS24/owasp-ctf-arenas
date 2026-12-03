@@ -2,7 +2,8 @@ services:
   web:
     build: ./app
     ports:
-      - "8080:80"
+      # Bind strictly to localhost so vulnerable lab is never exposed on LAN
+      - "127.0.0.1:8080:80"
     depends_on:
       db:
         condition: service_healthy

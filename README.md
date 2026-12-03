@@ -23,7 +23,7 @@
 
 <br/>
 
-**OWASP CTF Arenas** is a collection of three intentionally vulnerable web applications built from scratch in Docker for the Cyberium "Hack The Grid" CTF tournament. Each arena ships as a self-contained local deployment (`PHP 8.2`, `MySQL 8.0`, `SQLite`) paired with step-by-step author walkthrough PDFs covering **67 challenge questions** across **75 pages** — grounding web attack vectors in practical HTTP access-log, WAF, and SIEM detection triage.
+**OWASP CTF Arenas** is a collection of three intentionally vulnerable web applications built from scratch in Docker for the Cyberium "Hack The Grid" CTF tournament. Each arena ships as a self-contained local deployment (`PHP 8.2`, `MySQL 8.0`, `SQLite`) paired with step-by-step author walkthrough PDFs covering **67 challenge questions** across **75 pages** — documenting vulnerable code paths, step-by-step exploitation, and code-level remediation.
 
 > **Lab Safety:** All three arenas contain deliberate application-layer flaws (`SQLi`, `XSS`, `LFI`, `Command Injection`, `Unrestricted Upload`) for isolated local training. Run strictly on `localhost`; never expose container ports to untrusted networks.
 

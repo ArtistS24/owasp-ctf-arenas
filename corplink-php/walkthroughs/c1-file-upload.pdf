@@ -1,5 +1,5 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%“Œ‹ž
 1 0 obj
 <<
 /F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 6 0 R /F5 9 0 R
@@ -326,10 +326,11 @@ endobj
 >>
 endobj
 39 0 obj
-<<
-/Author (Cyberium Arena) /CreationDate (D:20260531121140+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260531121140+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (CorpLink PHP Lab \204 01 File Upload) /Trapped /False
->>
+<< /Title (CorpLink PHP Lab - 01 File Upload)
+   /Author (Denis Albin)
+   /Subject (Web Application Security Walkthrough)
+   /Creator (Denis Albin)
+   /Producer (Denis Albin) >>
 endobj
 40 0 obj
 <<
@@ -417,167 +418,59 @@ endobj
 xref
 0 52
 0000000000 65535 f 
-0000000061 00000 n 
-0000000132 00000 n 
-0000000239 00000 n 
-0000000351 00000 n 
-0000000428 00000 n 
-0000000623 00000 n 
-0000000728 00000 n 
-0000127733 00000 n 
-0000128320 00000 n 
-0000128435 00000 n 
-0000128694 00000 n 
-0000258894 00000 n 
-0000259480 00000 n 
-0000259740 00000 n 
-0000260000 00000 n 
-0000260260 00000 n 
-0000480005 00000 n 
-0000480430 00000 n 
-0000520450 00000 n 
-0000520893 00000 n 
-0000521202 00000 n 
-0000573065 00000 n 
-0000573446 00000 n 
-0000573706 00000 n 
-0000628574 00000 n 
-0000628970 00000 n 
-0000629230 00000 n 
-0000763052 00000 n 
-0000763495 00000 n 
-0000763755 00000 n 
-0000896906 00000 n 
-0000897343 00000 n 
-0000897603 00000 n 
-0000967807 00000 n 
-0000968313 00000 n 
-0001023766 00000 n 
-0001024213 00000 n 
-0001024522 00000 n 
-0001024592 00000 n 
-0001024897 00000 n 
-0001025031 00000 n 
-0001025704 00000 n 
-0001027518 00000 n 
-0001029150 00000 n 
-0001030936 00000 n 
-0001032608 00000 n 
-0001034600 00000 n 
-0001036429 00000 n 
-0001038078 00000 n 
-0001039877 00000 n 
-0001041598 00000 n 
+0000000015 00000 n 
+0000000086 00000 n 
+0000000193 00000 n 
+0000000305 00000 n 
+0000000382 00000 n 
+0000000577 00000 n 
+0000000682 00000 n 
+0000127687 00000 n 
+0000128274 00000 n 
+0000128389 00000 n 
+0000128648 00000 n 
+0000258848 00000 n 
+0000259434 00000 n 
+0000259694 00000 n 
+0000259954 00000 n 
+0000260214 00000 n 
+0000479959 00000 n 
+0000480384 00000 n 
+0000520404 00000 n 
+0000520847 00000 n 
+0000521156 00000 n 
+0000573019 00000 n 
+0000573400 00000 n 
+0000573660 00000 n 
+0000628528 00000 n 
+0000628924 00000 n 
+0000629184 00000 n 
+0000763006 00000 n 
+0000763449 00000 n 
+0000763709 00000 n 
+0000896860 00000 n 
+0000897297 00000 n 
+0000897557 00000 n 
+0000967761 00000 n 
+0000968267 00000 n 
+0001023720 00000 n 
+0001024167 00000 n 
+0001024476 00000 n 
+0001024546 00000 n 
+0001024740 00000 n 
+0001024874 00000 n 
+0001025547 00000 n 
+0001027361 00000 n 
+0001028993 00000 n 
+0001030779 00000 n 
+0001032451 00000 n 
+0001034443 00000 n 
+0001036272 00000 n 
+0001037921 00000 n 
+0001039720 00000 n 
+0001041441 00000 n 
 trailer
-<<
-/ID 
-[<f624a76b389e8ab4b92d8b14e41269af><f624a76b389e8ab4b92d8b14e41269af>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 39 0 R
-/Root 38 0 R
-/Size 52
->>
+<< /Size 52 /Root 38 0 R /Info 39 0 R /ID [<7c1df5ea061097612de6d175a6674044><7c1df5ea061097612de6d175a6674044>] >>
 startxref
-1043646
-%%EOF
-%BeginExifToolUpdate
-38 0 obj
-<<
-/PageMode /UseNone
-/Pages 40 0 R
-/Type /Catalog
-/Metadata 52 0 R
->>
-endobj
-39 0 obj
-<<
-/Author (Denis Albin)
-/Creator (Denis Albin)
-/Subject (Web Application Security Walkthrough)
-/Title (CorpLink PHP Lab - 01 File Upload)
->>
-endobj
-52 0 obj
-<<
-/Type /Metadata
-/Subtype /XML
-/Length 3227
->>
-stream
-<?xpacket begin='ï»¿' id='W5M0MpCehiHzreSzNTczkc9d'?>
-<x:xmpmeta xmlns:x='adobe:ns:meta/' x:xmptk='Image::ExifTool 13.50'>
-<rdf:RDF xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#'>
-
- <rdf:Description rdf:about=''
-  xmlns:dc='http://purl.org/dc/elements/1.1/'>
-  <dc:creator>
-   <rdf:Seq>
-    <rdf:li>Denis Albin</rdf:li>
-   </rdf:Seq>
-  </dc:creator>
-  <dc:subject>
-   <rdf:Bag>
-    <rdf:li>Web Application Security Walkthrough</rdf:li>
-   </rdf:Bag>
-  </dc:subject>
-  <dc:title>
-   <rdf:Alt>
-    <rdf:li xml:lang='x-default'>CorpLink PHP Lab - 01 File Upload</rdf:li>
-   </rdf:Alt>
-  </dc:title>
- </rdf:Description>
-
- <rdf:Description rdf:about=''
-  xmlns:pdf='http://ns.adobe.com/pdf/1.3/'>
-  <pdf:Author>Denis Albin</pdf:Author>
- </rdf:Description>
-</rdf:RDF>
-</x:xmpmeta>
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-                                                                                                    
-<?xpacket end='w'?>
-endstream
-endobj
-xref
-0 1
-0000000000 65535 f 
-38 2
-0001044925 00000 n 
-0001045012 00000 n 
-52 1
-0001045170 00000 n 
-trailer
-<<
-/ID [ <f624a76b389e8ab4b92d8b14e41269af> <f724a76b389e8ab4b92d8b14e41269af> ]
-/Info 39 0 R
-/Root 38 0 R
-/Size 53
-/Prev 1043646
->>
-%EndExifToolUpdate 1044904
-startxref
-1048481
+1043489
 %%EOF

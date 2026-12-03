@@ -25,7 +25,7 @@ fi
 
 cd "$(dirname "$0")"
 echo "[*] Building and starting CorpNet arena..."
-"${COMPOSE_CMD[@]}" down --rmi local 2>/dev/null || true
+# Start or resume existing containers without wiping MySQL state
 "${COMPOSE_CMD[@]}" up --build -d
 
 echo "[*] Waiting for http://localhost:8080..."
